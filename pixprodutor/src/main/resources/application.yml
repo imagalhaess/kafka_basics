@@ -2,7 +2,7 @@ spring:
   application:
     name: pixprodutor
   datasource:
-    url: jdbc:postgresql://localhost:5432/aulakafka
+    url: jdbc:postgresql://localhost:5432/pix_db
     username: devuser
     password: dev1234
   jpa:

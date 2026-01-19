@@ -23,7 +23,7 @@ A arquitetura segue o padrao **Producer-Consumer**, demonstrando conceitos funda
 ┌─────────────────┐         ┌─────────────────┐         ┌─────────────────┐
 │                 │         │                 │         │                 │
 │   PostgreSQL    │<────────│  PIX CONSUMIDOR │<────────│   KAFKA BROKER  │
-│   (aulakafka)   │         │   (porta 8083)  │         │   (pix-topic)   │
+│   (pix_db)   │         │   (porta 8083)  │         │   (pix-topic)   │
 │                 │         │                 │         │                 │
 └─────────────────┘         └─────────────────┘         └─────────────────┘
 ```
@@ -104,9 +104,9 @@ pix/
 Crie o banco de dados e o usuario:
 
 ```sql
-CREATE DATABASE aulakafka;
+CREATE DATABASE pix_db;
 CREATE USER devuser WITH PASSWORD 'dev1234';
-GRANT ALL PRIVILEGES ON DATABASE aulakafka TO devuser;
+GRANT ALL PRIVILEGES ON DATABASE pix_db TO devuser;
 ```
 
 Insira algumas chaves Pix validas para teste:
