@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(git add:*)",
-      "Bash(git -c user.name=\"Isabela M.\" -c user.email=\"magalhaes569@gmail.com\" commit -m \"$\\(cat <<''EOF''\nrefactor: reorganiza projeto e aplica boas praticas\n\n- Remove pasta src/ legada com arquivos nao relacionados ao projeto\n- Remove beans de producer nao utilizados em ConsumerKafkaConfig\n- Substitui System.out.println por Logger em PixValidator\n- Adiciona tratamento de null no processamento de mensagens\n- Remove classe KeyNotFoundException nao utilizada\n- Remove dependencia kafka-streams nao utilizada\n- Limpa POMs removendo elementos vazios e padronizando groupId\n- Atualiza versao dos modulos para 1.0.0\n- Adiciona README.md com documentacao completa do projeto\nEOF\n\\)\")"
-    ]
-  }
-}
